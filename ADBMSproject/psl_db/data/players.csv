@@ -1,0 +1,37 @@
+player_id,name,team_id,role,nationality
+1,Babar Azam,1,Batsman,Pakistan
+2,Mohammad Amir,1,Bowler,Pakistan
+3,Sharjeel Khan,1,Batsman,Pakistan
+4,Imad Wasim,1,All-Rounder,Pakistan
+5,Joe Clarke,1,Batsman,England
+6,Aamer Yamin,1,All-Rounder,Pakistan
+7,Fakhar Zaman,2,Batsman,Pakistan
+8,Shaheen Afridi,2,Bowler,Pakistan
+9,Rashid Khan,2,Bowler,Afghanistan
+10,Abdullah Shafique,2,Batsman,Pakistan
+11,David Wiese,2,All-Rounder,South Africa
+12,Zaman Khan,2,Bowler,Pakistan
+13,Sarfaraz Ahmed,3,Wicketkeeper,Pakistan
+14,Jason Roy,3,Batsman,England
+15,Mohammad Nawaz,3,All-Rounder,Pakistan
+16,Naseem Shah,3,Bowler,Pakistan
+17,Will Smeed,3,Batsman,England
+18,Abrar Ahmed,3,Bowler,Pakistan
+19,Mohammad Rizwan,4,Wicketkeeper,Pakistan
+20,Wahab Riaz,4,Bowler,Pakistan
+21,Rovman Powell,4,Batsman,West Indies
+22,Saim Ayub,4,Batsman,Pakistan
+23,Salman Irshad,4,Bowler,Pakistan
+24,Tom Kohler-Cadmore,4,Batsman,England
+25,Shadab Khan,5,All-Rounder,Pakistan
+26,Paul Stirling,5,Batsman,Ireland
+27,Colin Munro,5,Batsman,New Zealand
+28,Faheem Ashraf,5,All-Rounder,Pakistan
+29,Hasan Ali,5,Bowler,Pakistan
+30,Alex Hales,5,Batsman,England
+31,Mohammad Wasim,6,Bowler,Pakistan
+32,Rilee Rossouw,6,Batsman,South Africa
+33,Khushdil Shah,6,All-Rounder,Pakistan
+34,Ihsanullah,6,Bowler,Pakistan
+35,Tim David,6,Batsman,Singapore
+36,Shan Masood,6,Batsman,Pakistan
